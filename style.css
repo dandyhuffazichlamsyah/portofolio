@@ -1351,6 +1351,7 @@ button {
   transition: transform var(--dur-med) var(--spring-snappy), background-color var(--dur-fast) ease-out;
 }
 
+.tl-marker.emerald { background: var(--emerald); }
 .tl-marker.blue { background: var(--accent); }
 .tl-marker.cyan { background: var(--teal); }
 .tl-marker.amber { background: var(--amber); }
@@ -1407,6 +1408,12 @@ button {
   padding: 4px 10px;
   border-radius: 999px;
   flex-shrink: 0;
+}
+
+.tl-badge.current {
+  background: var(--emerald-soft);
+  color: var(--emerald);
+  border: 1px solid var(--emerald-border);
 }
 
 .tl-badge.freelance {
