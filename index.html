@@ -11,12 +11,13 @@
     content="Dandy Huffaz Ichlamsyah, UBSI, Sistem Informasi, Politeknik APP Jakarta, JNE, Citoxpress, SMPIT Nurul Hikmah, portofolio" />
   <meta property="og:title" content="Dandy Huffaz Ichlamsyah • Sistem Informasi UBSI" />
   <meta property="og:description"
-    content="Portofolio akademis mahasiswa Sistem Informasi UBSI — pengembang software dan profesional logistik." />
+    content="Portofolio akademis mahasiswa Sistem Informasi UBSI, pengembang software dan profesional logistik." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <meta name="theme-color" content="#F8F7F4" />
   <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -55,98 +56,123 @@
 
   <!-- HERO -->
   <section id="hero" class="hero-section" aria-label="Halaman utama">
-    <div class="hero-bg">
+    <div class="hero-bg" aria-hidden="true">
+      <canvas id="hero-ambient-canvas" class="hero-ambient-canvas"></canvas>
       <div class="hero-grid-pattern"></div>
-      <div class="hero-blur-1"></div>
-      <div class="hero-blur-2"></div>
+      <div class="hero-vignette"></div>
     </div>
     <div class="hero-container">
       <div class="hero-left">
-        <div class="hero-ubsi-badge" id="hero-ubsi-badge">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-            <path d="M6 12v5c3 3 9 3 12 0v-5" />
-          </svg>
-          Universitas Bina Sarana Informatika
+        <div class="hero-meta-bar">
+          <div class="hero-ubsi-badge" id="hero-ubsi-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+            Universitas Bina Sarana Informatika
+          </div>
+          <span class="hero-index-tag">00 / PORTOFOLIO</span>
         </div>
-        <div class="hero-label">Mahasiswa Sistem Informasi</div>
+
+        <div class="hero-label">Mahasiswa Sistem Informasi &amp; Operasional Logistik</div>
+
         <h1 class="hero-name" id="hero-name">
-          Dandy Huffaz<br />
-          <em class="hero-name-em">Ichlamsyah</em>
+          <span class="kinetic-line"><span class="kinetic-inner">Dandy Huffaz</span></span>
+          <span class="kinetic-line"><span class="kinetic-inner"><em class="hero-name-em">Ichlamsyah</em></span></span>
         </h1>
+
         <div class="hero-typewriter-row">
-          <span class="hero-tw-prefix">Berfokus pada&nbsp;</span>
-          <span class="hero-tw" id="hero-tw" aria-live="polite"></span>
+          <span class="hero-tw-prefix">Berfokus pada</span>
+          <span class="hero-tw-pill">
+            <span class="hero-tw" id="hero-tw" aria-live="polite">Digital Administrative Specialist</span>
+          </span>
         </div>
+
         <p class="hero-desc">
           Mahasiswa aktif Sistem Informasi di UBSI (angkatan 2023) dan Lulusan D1 Politeknik APP Jakarta (2022) yang
-          tertarik pada
-          pengembangan perangkat lunak, perancangan basis data, serta operasional logistik.
+          tertarik pada pengembangan perangkat lunak, perancangan basis data, serta operasional logistik.
         </p>
+
         <div class="hero-btns">
-          <a href="#proyek" class="btn-primary" id="hero-btn-proyek">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <a href="#proyek" class="btn-primary magnetic-btn" id="hero-btn-proyek">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
               <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
             </svg>
             Lihat Proyek
           </a>
-          <a href="#kontak" class="btn-outline" id="hero-btn-kontak">Hubungi Saya</a>
+          <a href="#kontak" class="btn-outline magnetic-btn" id="hero-btn-kontak">Hubungi Saya</a>
+        </div>
+
+        <div class="hero-metrics" aria-label="Ringkasan capaian">
+          <div class="hm-item">
+            <span class="hm-val tabular-nums" data-counter="6">6</span>
+            <span class="hm-lbl">Proyek &amp; Riset</span>
+          </div>
+          <div class="hm-divider" aria-hidden="true"></div>
+          <div class="hm-item">
+            <span class="hm-val tabular-nums" data-counter="19">19</span>
+            <span class="hm-lbl">Sertifikasi</span>
+          </div>
+          <div class="hm-divider" aria-hidden="true"></div>
+          <div class="hm-item">
+            <span class="hm-val tabular-nums">3.95</span>
+            <span class="hm-lbl">IPK D1 Cum Laude</span>
+          </div>
         </div>
       </div>
+
       <div class="hero-right">
-        <div class="hero-card" id="hero-card">
-          <div class="hc-glow"></div>
+        <div class="hero-card" id="hero-card" data-specular>
+          <div class="hc-header-strip">
+            <span class="hc-dossier-id">ID • DHI-2026</span>
+            <span class="hc-status-pill">Aktif Berkolaborasi</span>
+          </div>
           <div class="hc-avatar-ring">
             <div class="hc-avatar" id="hc-avatar">
-              <img src="foto-dandy.png" alt="Dandy Huffaz Ichlamsyah" class="hc-avatar-img" />
+              <img src="foto-dandy.png" alt="Dandy Huffaz Ichlamsyah" class="hc-avatar-img" width="96" height="96" />
             </div>
           </div>
           <div class="hc-name">Dandy Huffaz Ichlamsyah</div>
           <div class="hc-role">Sistem Informasi &amp; Logistik</div>
-          <div class="hc-univ">UBSI &amp; Politeknik APP</div>
+          <div class="hc-univ">UBSI &amp; Politeknik APP Jakarta</div>
           <div class="hc-tags">
-            <span class="hc-tag blue">PHP</span>
-            <span class="hc-tag cyan">CodeIgniter</span>
-            <span class="hc-tag green">MySQL</span>
-            <span class="hc-tag purple">Python</span>
-            <span class="hc-tag red">Generative AI</span>
-            <span class="hc-tag amber">Logistik</span>
+            <span class="hc-tag">PHP</span>
+            <span class="hc-tag">Laravel</span>
+            <span class="hc-tag">CodeIgniter</span>
+            <span class="hc-tag">MySQL</span>
+            <span class="hc-tag">Python</span>
+            <span class="hc-tag">Generative AI</span>
+            <span class="hc-tag">Logistik</span>
           </div>
           <div class="hc-focus-areas">
             <div class="hc-focus-title">Core Specializations</div>
             <div class="hc-focus-item">
+              <span class="hc-focus-idx">01</span>
               <span class="hc-focus-name">Digital Administrative Specialist</span>
             </div>
             <div class="hc-focus-item">
+              <span class="hc-focus-idx">02</span>
               <span class="hc-focus-name">Generative AI &amp; Web/Mobile Developer</span>
             </div>
             <div class="hc-focus-item">
+              <span class="hc-focus-idx">03</span>
               <span class="hc-focus-name">Generative AI &amp; Data Engineer</span>
             </div>
           </div>
         </div>
-        <div class="float-chip chip-1" aria-hidden="true">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M12 2L2 7l10 5 10-5-10-5z" />
-            <path d="M2 17l10 5 10-5" />
-            <path d="M2 12l10 5 10-5" />
-          </svg>
-          Generative AI
-        </div>
-        <div class="float-chip chip-2" aria-hidden="true">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
-            <line x1="8" y1="21" x2="16" y2="21" />
-            <line x1="12" y1="17" x2="12" y2="21" />
-          </svg>
-          Web &amp; Mobile Dev
-        </div>
       </div>
     </div>
-    <div class="hero-scroll-hint" aria-hidden="true">
-      <div class="scroll-line-anim"></div>
-      <span>Scroll</span>
+
+    <div class="hero-bottom-bar">
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <div class="scroll-line-anim"></div>
+        <span>Gulir untuk Menjelajah</span>
+      </div>
+      <button type="button" class="motion-toggle-btn" id="motion-toggle" aria-label="Jeda animasi latar">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></svg>
+        <span class="motion-toggle-label">Jeda Latar</span>
+      </button>
     </div>
   </section>
 
@@ -160,7 +186,7 @@
       </div>
       <div class="tentang-grid">
         <div class="tentang-text reveal">
-          <p class="tentang-lead">
+          <p class="tentang-lead" data-kinetic-scrub>
             Saya Dandy Huffaz Ichlamsyah, mahasiswa aktif program studi <strong>Sistem Informasi</strong> di Universitas
             Bina Sarana Informatika (UBSI).
           </p>
@@ -226,7 +252,7 @@
           </div>
         </div>
         <div class="tentang-aside reveal">
-          <div class="info-card" id="info-card-akademik">
+          <div class="info-card" id="info-card-akademik" data-specular>
             <div class="ic-title">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
@@ -243,7 +269,7 @@
                   Jakarta</span></div>
             </div>
           </div>
-          <div class="info-card" id="info-card-kontak">
+          <div class="info-card" id="info-card-kontak" data-specular>
             <div class="ic-title">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
@@ -294,7 +320,7 @@
 
       <div class="edukasi-list reveal">
         <!-- UBSI -->
-        <div class="edukasi-item-row" id="edu-ubsi">
+        <div class="edukasi-item-row" id="edu-ubsi" data-specular>
           <div class="edu-icon blue">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
@@ -311,7 +337,7 @@
         </div>
 
         <!-- Politeknik APP -->
-        <div class="edukasi-item-row" id="edu-app">
+        <div class="edukasi-item-row" id="edu-app" data-specular>
           <div class="edu-icon cyan">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" />
@@ -321,7 +347,7 @@
           <div class="edu-info">
             <div class="edu-time">Lulus 2022</div>
             <h3 class="edu-name">Politeknik APP Jakarta (Kementerian Perindustrian RI)</h3>
-            <div class="edu-degree">D1 Distribusi &amp; Delivery (IPK: 3.95 / 4.00 — Cum Laude)</div>
+            <div class="edu-degree">D1 Distribusi &amp; Delivery (IPK: 3.95 / 4.00 • Cum Laude)</div>
             <div class="edu-desc">Mempelajari manajemen rantai pasok (Supply Chain), sistem pergudangan, administrasi
               distribusi, serta operasional ekspedisi.</div>
             <div class="edu-ta">
@@ -343,6 +369,7 @@
         <div class="sec-line"></div>
       </div>
       <div class="pengalaman-timeline reveal">
+        <div class="tl-spine-track" aria-hidden="true"><div class="tl-spine-fill" id="tl-spine-fill"></div></div>
 
         <!-- Freelance - Event Coordinator Assistant -->
         <div class="timeline-item" id="exp-freelance-event">
@@ -369,7 +396,7 @@
         </div>
 
         <!-- Freelance - Admin Event -->
-        <div class="timeline-item" id="exp-freelance-admin">
+        <div class="timeline-item" id="exp-freelance-relations">
           <div class="tl-marker cyan"></div>
           <div class="tl-content">
             <div class="tl-header">
@@ -393,7 +420,7 @@
         </div>
 
         <!-- Freelance - Admin Event -->
-        <div class="timeline-item" id="exp-freelance-admin">
+        <div class="timeline-item" id="exp-freelance-data">
           <div class="tl-marker cyan"></div>
           <div class="tl-content">
             <div class="tl-header">
@@ -471,27 +498,183 @@
     </div>
   </section>
 
-  <!-- PROYEK -->
-    <!-- PROYEK -->
-    <!-- PROYEK -->
-    <!-- PROYEK -->
-    <!-- PROYEK -->
-  <section id="proyek" class="section bg-light" aria-label="Proyek akademik">
-    <div class="container">
-      <div class="sec-header reveal">
-        <span class="sec-num">04</span>
-        <h2 class="sec-title">Proyek &amp; Portofolio Web</h2>
-        <div class="sec-line"></div>
+  <!-- PROYEK (Section 04 — Dark Architectural Showcase Stage) -->
+  <section id="proyek" class="stage-section" aria-label="Proyek dan portofolio web">
+    <!-- ACT A: SCROLL-TO-EXPAND ARCHITECTURAL PORTAL + KINETIC WORD MORPH (Desktop >= 1024px) -->
+    <div class="scroll-expand-track" id="scroll-expand-track">
+      <div class="scroll-expand-sticky">
+        <div class="scroll-expand-frame" id="scroll-expand-frame">
+          <div class="scroll-expand-beams" aria-hidden="true"></div>
+          <div class="scroll-expand-inner">
+            <div class="se-eyebrow">
+              <span class="sec-num sec-num-dark">04</span>
+              <span class="se-kicker">ARSITEKTUR &amp; EKSEKUSI NYATA</span>
+            </div>
+            <h2 class="se-headline">
+              <span class="se-static">Membangun</span>
+              <span class="se-morph-slot" id="se-morph-slot" aria-live="polite">
+                <span class="se-morph-word is-active" data-word="0">Sistem Enterprise.</span>
+                <span class="se-morph-word" data-word="1">Portal Institusi.</span>
+                <span class="se-morph-word" data-word="2">Platform Edukasi.</span>
+                <span class="se-morph-word" data-word="3">Otomasi Logistik.</span>
+              </span>
+            </h2>
+            <p class="se-desc" id="se-morph-desc">
+              Dari sistem penggajian pergudangan siap audit hingga portal web produksi yang berjalan nyata setiap hari.
+            </p>
+            <div class="se-dots" aria-hidden="true">
+              <span class="se-pip is-active" data-pip="0"></span>
+              <span class="se-pip" data-pip="1"></span>
+              <span class="se-pip" data-pip="2"></span>
+              <span class="se-pip" data-pip="3"></span>
+            </div>
+          </div>
         </div>
-      <p class="sec-desc">Aplikasi web nyata dan sistem informasi terpadu yang telah dibangun, dideploy, dan digunakan untuk kebutuhan operasional industri maupun institusi</p>
+      </div>
+    </div>
 
-      <!-- 2-COLUMN PREMIUM PROJECT SHOWCASE (DARK NAVY THEME) -->
-      <div class="project-showcase-grid">
+    <!-- ACT B: NATIVE STICKY 3D CARD-SWAP FEATURED CINEMA (Zero pin-spacer / transform conflict) -->
+    <div class="cinema-track" id="cinema-track">
+      <div class="cinema-sticky">
+        <div class="container cinema-container">
+          <div class="cinema-header">
+            <div class="cinema-title-group">
+              <span class="cinema-eyebrow">FEATURED ARCHITECTURE REEL</span>
+              <span class="cinema-act-counter tabular-nums" id="cinema-counter">01 / 04</span>
+            </div>
+            <div class="cinema-rail" role="tablist" aria-label="Navigasi sorotan proyek">
+              <button type="button" class="cinema-rail-btn is-active" data-act="0" role="tab" aria-selected="true"><span class="tabular-nums">01</span> Gudang DHI</button>
+              <button type="button" class="cinema-rail-btn" data-act="1" role="tab" aria-selected="false"><span class="tabular-nums">02</span> SMPIT PPDB</button>
+              <button type="button" class="cinema-rail-btn" data-act="2" role="tab" aria-selected="false"><span class="tabular-nums">03</span> Pinpin LMS</button>
+              <button type="button" class="cinema-rail-btn" data-act="3" role="tab" aria-selected="false"><span class="tabular-nums">04</span> Nineetiestudio</button>
+            </div>
+          </div>
+
+          <div class="cinema-grid">
+            <!-- 3D Stacked Card-Swap Stage -->
+            <div class="card-swap-stage" id="card-swap-stage">
+              <div class="swap-card is-front" data-slide="0">
+                <div class="cinema-browser-bar">
+                  <div class="mb-dots"><span class="rd"></span><span class="yl"></span><span class="gn"></span></div>
+                  <div class="mb-url">localhost/PT-DHI-Pergudangan/public</div>
+                </div>
+                <div class="swap-screen">
+                  <img src="gudang-dhi-screenshot.webp" alt="Antarmuka Sistem Penggajian Gudang DHI" class="cinema-img" loading="eager" />
+                </div>
+              </div>
+
+              <div class="swap-card is-next" data-slide="1">
+                <div class="cinema-browser-bar">
+                  <div class="mb-dots"><span class="rd"></span><span class="yl"></span><span class="gn"></span></div>
+                  <div class="mb-url">smpit-nurulhikmah.sch.id</div>
+                </div>
+                <div class="swap-screen">
+                  <img src="smpit-screenshot.webp" alt="Antarmuka Portal PPDB SMPIT Nurul Hikmah" class="cinema-img" loading="lazy" />
+                </div>
+              </div>
+
+              <div class="swap-card is-back" data-slide="2">
+                <div class="cinema-browser-bar">
+                  <div class="mb-dots"><span class="rd"></span><span class="yl"></span><span class="gn"></span></div>
+                  <div class="mb-url">pinpin-lms.edu</div>
+                </div>
+                <div class="swap-screen">
+                  <img src="pinpin-screenshot.webp" alt="Antarmuka Pinpin E-Learning LMS" class="cinema-img" loading="lazy" />
+                </div>
+              </div>
+
+              <div class="swap-card is-far" data-slide="3">
+                <div class="cinema-browser-bar">
+                  <div class="mb-dots"><span class="rd"></span><span class="yl"></span><span class="gn"></span></div>
+                  <div class="mb-url">nineetiestudio.vercel.app</div>
+                </div>
+                <div class="swap-screen">
+                  <img src="nineetiestudio-screenshot.webp" alt="Antarmuka Nineetiestudio Photography Portal" class="cinema-img" loading="lazy" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Synced Narrative Cross-Morph Column -->
+            <div class="cinema-side">
+              <div class="cinema-progress-track" aria-hidden="true">
+                <div class="cinema-progress-fill" id="cinema-progress-fill"></div>
+              </div>
+
+              <div class="cinema-narrative">
+                <article class="cinema-story is-active" data-story="0">
+                  <span class="cinema-tag tag-amber">Proyek Unggulan • Enterprise Payroll</span>
+                  <h3 class="cinema-title">Sistem Penggajian &amp; Operasional Gudang (Gudang DHI)</h3>
+                  <p class="cinema-copy">Digitalisasi penuh operasional pergudangan: master data 24+ staf shift, presensi web, persetujuan tukar shift, kalkulasi payroll massal berbasis tarif jabatan, hingga laporan analitik siap audit.</p>
+                  <div class="cinema-stack">
+                    <span>PHP</span><span>Laravel</span><span>Blade</span><span>MySQL</span><span>Bootstrap</span>
+                  </div>
+                  <a href="#proj-gudang-dhi" class="cinema-jump-link">Lihat Spesifikasi Lengkap &darr;</a>
+                </article>
+
+                <article class="cinema-story" data-story="1">
+                  <span class="cinema-tag tag-emerald">Deployed / Live • Arsitektur MVC</span>
+                  <h3 class="cinema-title">Sistem PPDB &amp; Portal Web SMPIT Nurul Hikmah</h3>
+                  <p class="cinema-copy">Portal sekolah resmi sekaligus sistem penerimaan santri baru multi-tahap dengan dashboard verifikasi pembayaran admin dan pengecekan status seleksi mandiri 100% digital.</p>
+                  <div class="cinema-stack">
+                    <span>PHP</span><span>CodeIgniter</span><span>Bootstrap</span><span>MySQL</span>
+                  </div>
+                  <a href="https://smpit-nurulhikmah.sch.id/" target="_blank" rel="noopener" class="cinema-jump-link">Kunjungi Website Live &rarr;</a>
+                </article>
+
+                <article class="cinema-story" data-story="2">
+                  <span class="cinema-tag tag-amber">Terbaik ke-2 IT Bootcamp UBSI • Gamified LMS</span>
+                  <h3 class="cinema-title">Pinpin E-Learning &amp; Gamification Platform</h3>
+                  <p class="cinema-copy">Platform LMS interaktif dengan sistem XP, streak harian, kuis evaluatif, modul kursus terstruktur, dan leaderboard untuk mendorong retensi belajar mahasiswa.</p>
+                  <div class="cinema-stack">
+                    <span>Laravel</span><span>Blade</span><span>MySQL</span><span>Tailwind CSS</span>
+                  </div>
+                  <a href="#proj-pinpin" class="cinema-jump-link">Lihat Spesifikasi Lengkap &darr;</a>
+                </article>
+
+                <article class="cinema-story" data-story="3">
+                  <span class="cinema-tag tag-blue">Live Vercel • Business Portal</span>
+                  <h3 class="cinema-title">Nineetiestudio Photography Portal</h3>
+                  <p class="cinema-copy">Landing page komersial jasa fotografi profesional di Jakarta dengan katalog paket Wedding, Wisuda, &amp; Event, galeri tajam berkecepatan tinggi, serta alur booking WhatsApp langsung.</p>
+                  <div class="cinema-stack">
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Vercel</span>
+                  </div>
+                  <a href="https://nineetiestudio.vercel.app/" target="_blank" rel="noopener" class="cinema-jump-link">Kunjungi Website Live &rarr;</a>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACT C: FULL 2-COLUMN PROJECT CATALOG (Desktop, Mobile & PDF) -->
+    <div class="stage-catalog">
+      <div class="container">
+        <div class="sec-header sec-header-dark reveal">
+          <span class="sec-num sec-num-dark">04</span>
+          <h2 class="sec-title sec-title-dark">Proyek &amp; Portofolio Web</h2>
+          <div class="sec-line sec-line-dark"></div>
+        </div>
+        <p class="sec-desc sec-desc-dark">Aplikasi web nyata dan sistem informasi terpadu yang telah dibangun, dideploy, dan digunakan untuk kebutuhan operasional industri maupun institusi.</p>
+
+        <!-- FILTER BAR PROYEK (VIEW TRANSITIONS) -->
+        <div class="catalog-toolbar catalog-toolbar-dark">
+          <div class="filter-bar" role="group" aria-label="Filter kategori proyek" data-filter-group="projects">
+            <button type="button" class="filter-pill is-active" data-filter="all">Semua <span class="fp-count tabular-nums">6</span></button>
+            <button type="button" class="filter-pill" data-filter="enterprise">Sistem &amp; Enterprise <span class="fp-count tabular-nums">3</span></button>
+            <button type="button" class="filter-pill" data-filter="web">Web &amp; Portal <span class="fp-count tabular-nums">2</span></button>
+            <button type="button" class="filter-pill" data-filter="riset">Riset &amp; UX <span class="fp-count tabular-nums">1</span></button>
+          </div>
+          <span class="catalog-counter tabular-nums" id="projects-count-label">Menampilkan 6 proyek</span>
+        </div>
+
+        <!-- 2-COLUMN PREMIUM PROJECT SHOWCASE (DARK OBSIDIAN SURFACE) -->
+        <div class="project-showcase-grid" id="project-showcase-grid">
 
         <!-- CARD 1: GUDANG DHI -->
-        <div class="proj-navy-card reveal" id="proj-gudang-dhi">
+        <div class="proj-navy-card reveal" id="proj-gudang-dhi" data-category="enterprise" data-specular>
           <div class="proj-navy-banner gold-banner">
-            <span class="trophy">🏢</span>
+            <span class="trophy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg></span>
             Proyek Unggulan • <strong>Sistem Penggajian Gudang DHI</strong>
           </div>
           <div class="proj-navy-mock">
@@ -505,7 +688,7 @@
           </div>
           <div class="proj-navy-body">
             <div class="proj-navy-badges">
-              <span class="proj-badge-pill badge-green-dark">● Active System</span>
+              <span class="proj-badge-pill badge-green-dark">Active System</span>
               <span class="proj-badge-pill badge-gold-dark">Enterprise Payroll</span>
               <span class="proj-badge-pill badge-blue-dark">Sistem Informasi</span>
             </div>
@@ -536,9 +719,9 @@
         </div>
 
         <!-- CARD 2: SMPIT NURUL HIKMAH -->
-        <div class="proj-navy-card reveal" id="proj-smpit">
+        <div class="proj-navy-card reveal" id="proj-smpit" data-category="enterprise" data-specular>
           <div class="proj-navy-banner">
-            <span class="trophy">🌐</span>
+            <span class="trophy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
             Proyek Utama • <strong>Website Profil &amp; PPDB SMPIT</strong>
           </div>
           <div class="proj-navy-mock">
@@ -552,7 +735,7 @@
           </div>
           <div class="proj-navy-body">
             <div class="proj-navy-badges">
-              <span class="proj-badge-pill badge-green-dark">● Deployed / Live</span>
+              <span class="proj-badge-pill badge-green-dark">Deployed / Live</span>
               <span class="proj-badge-pill badge-blue-dark">Studi Kasus Nyata</span>
               <span class="proj-badge-pill badge-purple-dark">Arsitektur MVC</span>
             </div>
@@ -588,9 +771,9 @@
         </div>
 
         <!-- CARD 3: PINPIN E-LEARNING (WITH REAL DASHBOARD SCREENSHOT) -->
-        <div class="proj-navy-card reveal" id="proj-pinpin">
+        <div class="proj-navy-card reveal" id="proj-pinpin" data-category="enterprise" data-specular>
           <div class="proj-navy-banner gold-banner">
-            <span class="trophy">🏆</span>
+            <span class="trophy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span>
             Prestasi Terbaik 2 • <strong>IT Bootcamp Software Dev UBSI</strong>
           </div>
           <div class="proj-navy-mock">
@@ -604,7 +787,7 @@
           </div>
           <div class="proj-navy-body">
             <div class="proj-navy-badges">
-              <span class="proj-badge-pill badge-gold-dark">🏆 Terbaik 2</span>
+              <span class="proj-badge-pill badge-gold-dark">Terbaik 2</span>
               <span class="proj-badge-pill badge-blue-dark">Gamified LMS</span>
               <span class="proj-badge-pill badge-purple-dark">Laravel Web App</span>
             </div>
@@ -635,9 +818,9 @@
         </div>
 
         <!-- CARD 4: NINEETIESTUDIO -->
-        <div class="proj-navy-card reveal" id="proj-nineeties">
+        <div class="proj-navy-card reveal" id="proj-nineeties" data-category="web" data-specular>
           <div class="proj-navy-banner">
-            <span class="trophy">📸</span>
+            <span class="trophy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg></span>
             Profil Komersial • <strong>Jasa Fotografi Profesional Jakarta</strong>
           </div>
           <div class="proj-navy-mock">
@@ -651,7 +834,7 @@
           </div>
           <div class="proj-navy-body">
             <div class="proj-navy-badges">
-              <span class="proj-badge-pill badge-green-dark">● Live Vercel</span>
+              <span class="proj-badge-pill badge-green-dark">Live Vercel</span>
               <span class="proj-badge-pill badge-blue-dark">Business Portal</span>
               <span class="proj-badge-pill badge-purple-dark">Portfolio Web</span>
             </div>
@@ -687,9 +870,9 @@
         </div>
 
         <!-- CARD 5: ROHIS SMAN 27 -->
-        <div class="proj-navy-card reveal" id="proj-rohis">
+        <div class="proj-navy-card reveal" id="proj-rohis" data-category="web" data-specular>
           <div class="proj-navy-banner">
-            <span class="trophy">🕌</span>
+            <span class="trophy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
             Portal Organisasi • <strong>Wadah Dakwah Digital Sekolah Modern</strong>
           </div>
           <div class="proj-navy-mock">
@@ -703,7 +886,7 @@
           </div>
           <div class="proj-navy-body">
             <div class="proj-navy-badges">
-              <span class="proj-badge-pill badge-green-dark">● Live Vercel</span>
+              <span class="proj-badge-pill badge-green-dark">Live Vercel</span>
               <span class="proj-badge-pill badge-blue-dark">Organization Web</span>
               <span class="proj-badge-pill badge-purple-dark">Next.js &amp; React</span>
             </div>
@@ -739,12 +922,12 @@
         </div>
 
         <!-- CARD 6: PENELITIAN & RISET AKADEMIK -->
-        <div class="proj-navy-card reveal" id="proj-penelitian-combo">
+        <div class="proj-navy-card reveal" id="proj-penelitian-combo" data-category="riset" data-specular>
           <div class="proj-navy-banner">
-            <span class="trophy">📑</span>
+            <span class="trophy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>
             Riset &amp; Publikasi • <strong>Digital Marketing &amp; Mobile UI/UX</strong>
           </div>
-          <div class="proj-navy-body" style="height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
+          <div class="proj-navy-body proj-research-body">
             <div>
               <div class="proj-navy-badges">
                 <span class="proj-badge-pill badge-blue-dark">Studi Ilmiah</span>
@@ -770,6 +953,7 @@
           </div>
         </div>
 
+        </div>
       </div>
     </div>
   </section>
@@ -784,10 +968,20 @@
         </div>
       <p class="sec-desc">Kompetensi terverifikasi (Klik kartu sertifikat untuk menampilkan verifikasi/dokumen
           sertifikat)</p>
-      <div class="cert-grid">
+      <div class="catalog-toolbar">
+        <div class="filter-bar" role="group" aria-label="Filter kategori sertifikasi" data-filter-group="certs">
+          <button type="button" class="filter-pill is-active" data-filter="all">Semua <span class="fp-count tabular-nums">19</span></button>
+          <button type="button" class="filter-pill" data-filter="genai">Gen AI &amp; LLM <span class="fp-count tabular-nums">10</span></button>
+          <button type="button" class="filter-pill" data-filter="bnsp">BNSP Nasional <span class="fp-count tabular-nums">2</span></button>
+          <button type="button" class="filter-pill" data-filter="data-dev">Data &amp; Software <span class="fp-count tabular-nums">4</span></button>
+          <button type="button" class="filter-pill" data-filter="bootcamp">Bootcamp &amp; Karir <span class="fp-count tabular-nums">3</span></button>
+        </div>
+        <span class="catalog-counter tabular-nums" id="certs-count-label">Menampilkan 19 sertifikat</span>
+      </div>
+      <div class="cert-grid" id="cert-grid">
 
         <!-- CERT IDCamp 2025 Level Expert -->
-        <div class="cert-card reveal" id="cert-idcamp-expert" data-title="IDCamp 2025 Level Expert — Gen AI Engineer"
+        <div class="cert-card reveal" id="cert-idcamp-expert" data-cert-cat="genai" data-specular tabindex="0" role="button" data-title="IDCamp 2025 Level Expert • Gen AI Engineer"
           data-issuer="Dicoding Indonesia (IDCamp 2025)" data-date="2026"
           data-desc="Sertifikat kelulusan alur belajar Gen AI Engineer level Mahir/Expert dari Program IDCamp 2025 dengan total estimasi 80 jam belajar."
           data-file="sertifikat/Sertifikat IDCamp 2025 Level Expert (Dandy Huffaz Ichlamsyah).pdf">
@@ -805,7 +999,7 @@
         </div>
 
         <!-- CERT 16 -->
-        <div class="cert-card reveal" id="cert-llm" data-title="Pengembangan Generative AI berbasis LLM"
+        <div class="cert-card reveal" id="cert-llm" data-cert-cat="genai" data-specular tabindex="0" role="button" data-title="Pengembangan Generative AI berbasis LLM"
           data-issuer="Dicoding Indonesia" data-date="2024"
           data-desc="Pengembangan model AI Generatif dengan mengoptimalkan Large Language Model (LLM) untuk berbagai use case."
           data-file="sertifikat/sertifikat_course_Pengembangan Generative AI berbasis LLM.pdf">
@@ -823,7 +1017,7 @@
         </div>
 
         <!-- CERT 13 -->
-        <div class="cert-card reveal" id="cert-google-ai" data-title="Google AI Professional Certificate"
+        <div class="cert-card reveal" id="cert-google-ai" data-cert-cat="genai" data-specular tabindex="0" role="button" data-title="Google AI Professional Certificate"
           data-issuer="Google (Coursera)" data-date="2026"
           data-desc="Sertifikasi profesional dari Google untuk penerapan AI dalam pemecahan masalah bisnis, analisis data, dan otomatisasi."
           data-file="sertifikat/Coursera C21DHH2USG3R.pdf">
@@ -844,7 +1038,7 @@
         </div>
 
         <!-- CERT 14 -->
-        <div class="cert-card reveal" id="cert-bnsp-analis" data-title="Sertifikasi Kompetensi Analis Program"
+        <div class="cert-card reveal" id="cert-bnsp-analis" data-cert-cat="bnsp" data-specular tabindex="0" role="button" data-title="Sertifikasi Kompetensi Analis Program"
           data-issuer="BNSP" data-date="2026"
           data-desc="Sertifikasi kompetensi resmi dari Badan Nasional Sertifikasi Profesi (BNSP) pada skema Analis Program."
           data-file="sertifikat/bnsp_analis_program.png">
@@ -863,7 +1057,7 @@
         </div>
 
         <!-- CERT 15 -->
-        <div class="cert-card reveal" id="cert-bnsp-db" data-title="Sertifikasi Kompetensi Database Administrator"
+        <div class="cert-card reveal" id="cert-bnsp-db" data-cert-cat="bnsp" data-specular tabindex="0" role="button" data-title="Sertifikasi Kompetensi Database Administrator"
           data-issuer="BNSP" data-date="2026"
           data-desc="Sertifikasi kompetensi resmi dari Badan Nasional Sertifikasi Profesi (BNSP) pada skema Database Administrator."
           data-file="sertifikat/bnsp_database_admin.png">
@@ -883,7 +1077,7 @@
         </div>
 
         <!-- CERT 1 -->
-        <div class="cert-card reveal" id="cert-ai" data-title="Belajar Dasar AI" data-issuer="Dicoding Indonesia"
+        <div class="cert-card reveal" id="cert-ai" data-cert-cat="genai" data-specular tabindex="0" role="button" data-title="Belajar Dasar AI" data-issuer="Dicoding Indonesia"
           data-date="2024"
           data-desc="Pemahaman fundamental Kecerdasan Buatan (Artificial Intelligence), Machine Learning dan Deep Learning sebagai basis teknologi cerdas."
           data-file="sertifikat/sertifikat_course_Belajar Dasar AI.pdf">
@@ -903,7 +1097,7 @@
         </div>
 
         <!-- CERT 2 -->
-        <div class="cert-card reveal" id="cert-prompt" data-title="Prompt Engineering" data-issuer="Dicoding Indonesia"
+        <div class="cert-card reveal" id="cert-prompt" data-cert-cat="genai" data-specular tabindex="0" role="button" data-title="Prompt Engineering" data-issuer="Dicoding Indonesia"
           data-date="2024"
           data-desc="Teknik komunikasi efektif dengan Generative AI (LLMs) untuk mengoptimalkan penulisan kode program dan otomatisasi."
           data-file="sertifikat/sertifikat_course_Prompt Engineering untuk Software Developer.pdf">
@@ -922,7 +1116,7 @@
         </div>
 
         <!-- CERT 17 -->
-        <div class="cert-card reveal" id="cert-coursera-supply-chain" data-title="AI in Supply Chain"
+        <div class="cert-card reveal" id="cert-coursera-supply-chain" data-cert-cat="genai" data-specular tabindex="0" role="button" data-title="AI in Supply Chain"
           data-issuer="Coursera" data-date="2026"
           data-desc="Penerapan Artificial Intelligence dan otomatisasi cerdas dalam optimalisasi rantai pasok (supply chain management)."
           data-file="sertifikat/Coursera_AI in Supply Chain.pdf">
@@ -940,7 +1134,7 @@
         </div>
 
         <!-- CERT 18 -->
-        <div class="cert-card reveal" id="cert-coursera-government" data-title="AI in Government"
+        <div class="cert-card reveal" id="cert-coursera-government" data-cert-cat="genai" data-specular tabindex="0" role="button" data-title="AI in Government"
           data-issuer="Coursera" data-date="2026"
           data-desc="Penerapan teknologi Artificial Intelligence dalam tata kelola pemerintahan, layanan publik, dan pembuatan kebijakan."
           data-file="sertifikat/Coursera_Ai In Goverment.pdf">
@@ -958,7 +1152,7 @@
         </div>
 
         <!-- CERT 3 -->
-        <div class="cert-card reveal" id="cert-ml" data-title="Machine Learning untuk Pemula"
+        <div class="cert-card reveal" id="cert-ml" data-cert-cat="data-dev" data-specular tabindex="0" role="button" data-title="Machine Learning untuk Pemula"
           data-issuer="Dicoding Indonesia" data-date="2024"
           data-desc="Metode pembuatan model prediksi berbasis data dengan algoritma Supervised dan Unsupervised Learning."
           data-file="sertifikat/sertifikat_course_Belajar Machine Learning untuk Pemula.pdf">
@@ -977,7 +1171,7 @@
         </div>
 
         <!-- CERT 4 -->
-        <div class="cert-card reveal" id="cert-python" data-title="Memulai Pemrograman Python"
+        <div class="cert-card reveal" id="cert-python" data-cert-cat="data-dev" data-specular tabindex="0" role="button" data-title="Memulai Pemrograman Python"
           data-issuer="Dicoding Indonesia" data-date="2024"
           data-desc="Penguasaan penulisan kode standar Python, konsep OOP (Object Oriented Programming), penulisan clean code, dan penanganan data."
           data-file="sertifikat/sertifikat_course_Memulai Pemrograman dengan Python.pdf">
@@ -997,7 +1191,7 @@
         </div>
 
         <!-- CERT 5 -->
-        <div class="cert-card reveal" id="cert-ai-pro" data-title="Artificial Intelligence" data-issuer="MySkill"
+        <div class="cert-card reveal" id="cert-ai-pro" data-cert-cat="genai" data-specular tabindex="0" role="button" data-title="Artificial Intelligence" data-issuer="MySkill"
           data-date="2024"
           data-desc="Penerapan praktis Artificial Intelligence pada lingkup bisnis dan industri, serta optimasi efisiensi."
           data-file="sertifikat/Sertifikat MySkill ARTIFICIAL INTELLIGENCE (2).pdf">
@@ -1017,7 +1211,7 @@
         </div>
 
         <!-- CERT 6 -->
-        <div class="cert-card reveal" id="cert-azure" data-title="Aplikasi Gen AI dengan Azure"
+        <div class="cert-card reveal" id="cert-azure" data-cert-cat="genai" data-specular tabindex="0" role="button" data-title="Aplikasi Gen AI dengan Azure"
           data-issuer="Dicoding Indonesia" data-date="2024"
           data-desc="Pengembangan aplikasi Generative AI menggunakan layanan Microsoft Azure untuk kebutuhan industri."
           data-file="sertifikat/sertifikat_course_Membangun Aplikasi Gen AI dengan Microsoft Azure.pdf">
@@ -1036,7 +1230,7 @@
         </div>
 
         <!-- CERT 7 -->
-        <div class="cert-card reveal" id="cert-sql" data-title="Data Analyst SQL & Python" data-issuer="DQLab"
+        <div class="cert-card reveal" id="cert-sql" data-cert-cat="data-dev" data-specular tabindex="0" role="button" data-title="Data Analyst SQL & Python" data-issuer="DQLab"
           data-date="2024"
           data-desc="Bootcamp intensif pengolahan data, analisis, dan visualisasi menggunakan SQL dan Python."
           data-file="sertifikat/certificate-DQLABStudy Case Bootcamp Data Analyst with SQL & Python.pdf">
@@ -1056,7 +1250,7 @@
         </div>
 
         <!-- CERT 8 -->
-        <div class="cert-card reveal" id="cert-se" data-title="Software Engineering" data-issuer="MySkill"
+        <div class="cert-card reveal" id="cert-se" data-cert-cat="data-dev" data-specular tabindex="0" role="button" data-title="Software Engineering" data-issuer="MySkill"
           data-date="2024"
           data-desc="Program intensif pengembangan software web dan pemahaman arsitektur rekayasa perangkat lunak."
           data-file="sertifikat/Dandy Huffaz Ichlamsyah - E-Certif SC Software Engineering MySkill.pdf">
@@ -1075,7 +1269,7 @@
         </div>
 
         <!-- CERT 9 -->
-        <div class="cert-card reveal" id="cert-n8n" data-title="AI and Automation with n8n" data-issuer="MySkill"
+        <div class="cert-card reveal" id="cert-n8n" data-cert-cat="genai" data-specular tabindex="0" role="button" data-title="AI and Automation with n8n" data-issuer="MySkill"
           data-date="2024"
           data-desc="Sertifikasi automasi alur kerja (workflow automation) menggunakan n8n dan integrasi dengan Artificial Intelligence."
           data-file="sertifikat/Dandy Huffaz Ichlamsyah – E-Certif SC AI and Automation with n8n Myskill-1.pdf">
@@ -1093,7 +1287,7 @@
         </div>
 
         <!-- CERT 10 -->
-        <div class="cert-card reveal" id="cert-career" data-title="IT Career Planning" data-issuer="Jarir (Microsoft)"
+        <div class="cert-card reveal" id="cert-career" data-cert-cat="bootcamp" data-specular tabindex="0" role="button" data-title="IT Career Planning" data-issuer="Jarir (Microsoft)"
           data-date="2024"
           data-desc="Perencanaan karier strategis pada industri teknologi informasi berbasis kurikulum Microsoft."
           data-file="sertifikat/Certificate of Appreciation - Successful Career Planning ITComputer.jpg">
@@ -1113,7 +1307,7 @@
         </div>
 
         <!-- CERT 11 -->
-        <div class="cert-card reveal" id="cert-ws" data-title="Workshop IT Bootcamp"
+        <div class="cert-card reveal" id="cert-ws" data-cert-cat="bootcamp" data-specular tabindex="0" role="button" data-title="Workshop IT Bootcamp"
           data-issuer="Universitas Bina Sarana Informatika" data-date="2025"
           data-desc="Pelatihan dan pembekalan teknis pengerjaan proyek real-world menggunakan teknologi web modern."
           data-file="sertifikat/Workshop IT Bootcamp Software Development For Industry.pdf">
@@ -1134,7 +1328,7 @@
         </div>
 
         <!-- CERT 12 -->
-        <div class="cert-card reveal" id="cert-boot-2" data-title="IT Bootcamp — Software Dev"
+        <div class="cert-card reveal" id="cert-boot-2" data-cert-cat="bootcamp" data-specular tabindex="0" role="button" data-title="IT Bootcamp • Software Dev"
           data-issuer="Universitas Bina Sarana Informatika" data-date="2025"
           data-desc="Program bootcamp intensif pengembangan software web yang diakhiri penyusunan proyek aplikasi."
           data-file="sertifikat/IT Bootcamp Software Development For Industry.pdf">
@@ -1146,7 +1340,7 @@
                 <line x1="12" y1="19" x2="20" y2="19" />
               </svg></div>
             <div class="cert-issuer">Universitas Bina Sarana Informatika</div>
-            <h3 class="cert-name">IT Bootcamp — Software Dev</h3>
+            <h3 class="cert-name">IT Bootcamp • Software Dev</h3>
             <p class="cert-desc">Simulasi proyek industri nyata, kolaborasi tim, dan presentasi teknis di hadapan para
               ahli.</p>
             <span class="cert-click-hint">Lihat Sertifikat &rarr;</span>
@@ -1166,10 +1360,10 @@
         <div class="sec-line"></div>
       </div>
       <div class="award-grid">
-        <div class="award-card featured reveal" id="aw-bootcamp">
-          <div class="aw-medal">🥈</div>
+        <div class="award-card featured reveal" id="aw-bootcamp" data-specular>
+          <div class="aw-medal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg></div>
           <div class="aw-body">
-            <div class="aw-yr">2025 — IT Bootcamp UBSI</div>
+            <div class="aw-yr">2025 • IT Bootcamp UBSI</div>
             <h3 class="aw-title">Terbaik ke-2 IT Bootcamp Software Dev Batch IV</h3>
             <p class="aw-desc">Meraih penghargaan sebagai pengembang perangkat lunak terbaik kedua pada program
               pelatihan intensif IT Bootcamp Software Development Batch IV yang diselenggarakan oleh UBSI. Penghargaan
@@ -1177,8 +1371,8 @@
             <span class="aw-org">Universitas Bina Sarana Informatika</span>
           </div>
         </div>
-        <div class="award-card reveal" id="aw-kkp">
-          <div class="aw-medal-sm">🏅</div>
+        <div class="award-card reveal" id="aw-kkp" data-specular>
+          <div class="aw-medal-sm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg></div>
           <div class="aw-body">
             <div class="aw-yr">Penghargaan Nasional</div>
             <h3 class="aw-title">Juara Harapan 1 KKP</h3>
@@ -1202,7 +1396,7 @@
         </div>
       <p class="sec-desc">Karya ilmiah yang diterbitkan dalam forum akademik</p>
       <div class="pub-list">
-        <div class="pub-card reveal" id="pub-1">
+        <div class="pub-card reveal" id="pub-1" data-specular>
           <div class="pub-num">01</div>
           <div class="pub-body">
             <div class="pub-tags">
@@ -1211,7 +1405,7 @@
               <span class="pub-tag">Industry 4.0</span>
             </div>
             <h3 class="pub-title">Digital Marketing Optimization for MSMEs</h3>
-            <p class="pub-sub">"Optimalisasi Affiliate Marketing Sebagai Alternatif Pemasaran Digital Bagi UMKM" —
+            <p class="pub-sub">"Optimalisasi Affiliate Marketing Sebagai Alternatif Pemasaran Digital Bagi UMKM" •
               Analisis empiris pemanfaatan ekosistem digital untuk meningkatkan daya saing UMKM di era industri 4.0.</p>
             <div class="pub-meta">
               <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1225,7 +1419,7 @@
             </div>
           </div>
         </div>
-        <div class="pub-card reveal" id="pub-2">
+        <div class="pub-card reveal" id="pub-2" data-specular>
           <div class="pub-num">02</div>
           <div class="pub-body">
             <div class="pub-tags">
@@ -1234,7 +1428,7 @@
               <span class="pub-tag">E-Commerce</span>
             </div>
             <h3 class="pub-title">Mobile Commerce UI/UX Design</h3>
-            <p class="pub-sub">"Perancangan UI/UX Penjualan Produk Makanan Cireng Mercon Berbasis Mobile" — Menerapkan
+            <p class="pub-sub">"Perancangan UI/UX Penjualan Produk Makanan Cireng Mercon Berbasis Mobile" • Menerapkan
               metodologi User Experience (UX) untuk meningkatkan conversion rate pada aplikasi food delivery.</p>
             <div class="pub-meta">
               <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1366,7 +1560,7 @@
             </div>
           </div>
           <div class="ach-chip" id="ach-kkp">
-            <div class="ach-chip-icon">🏅</div>
+            <div class="ach-chip-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg></div>
             <div>
               <div class="ach-chip-lbl">Pengakuan Kompetensi Kepemimpinan</div>
               <div class="ach-chip-txt">Juara Harapan 1 KKP Tingkat Nasional</div>
@@ -1388,7 +1582,7 @@
       <p class="sec-desc">Tertarik untuk berkolaborasi, berdiskusi tentang teknologi, atau sekadar menyapa?</p>
       <div class="kontak-grid">
         <div class="kontak-left reveal">
-          <h3 class="kontak-cta">Mari Berkolaborasi! 🚀</h3>
+          <h3 class="kontak-cta">Mari Berkolaborasi</h3>
           <p class="kontak-txt">Saya terbuka untuk diskusi proyek akademik, kolaborasi penelitian, magang, atau
             kesempatan pengembangan profesional di bidang Sistem Informasi dan pengembangan perangkat lunak.</p>
           <div class="contact-channels">
@@ -1446,14 +1640,16 @@
           </div>
         </div>
         <div class="kontak-right reveal">
-          <form class="cform" id="contact-form" onsubmit="handleFormSubmit(event)" novalidate>
+          <form class="cform" id="contact-form" novalidate data-state="IDLE">
             <div class="fg">
               <label for="f-name" class="fl">Nama Lengkap</label>
-              <input type="text" id="f-name" name="name" class="fi" placeholder="Nama Anda" required />
+              <input type="text" id="f-name" name="name" class="fi" placeholder="Nama Anda" autocomplete="name" required aria-describedby="err-name" />
+              <span class="field-error" id="err-name" role="alert"></span>
             </div>
             <div class="fg">
               <label for="f-email" class="fl">Alamat Email</label>
-              <input type="email" id="f-email" name="email" class="fi" placeholder="email@contoh.com" required />
+              <input type="email" id="f-email" name="email" class="fi" placeholder="email@contoh.com" autocomplete="email" required aria-describedby="err-email" />
+              <span class="field-error" id="err-email" role="alert"></span>
             </div>
             <div class="fg">
               <label for="f-subject" class="fl">Subjek</label>
@@ -1461,21 +1657,21 @@
             </div>
             <div class="fg">
               <label for="f-msg" class="fl">Pesan</label>
-              <textarea id="f-msg" name="message" class="fi ft" rows="5" placeholder="Tuliskan pesan Anda di sini..."
-                required></textarea>
+              <textarea id="f-msg" name="message" class="fi ft" rows="5" placeholder="Tuliskan pesan Anda di sini..." required aria-describedby="err-msg"></textarea>
+              <span class="field-error" id="err-msg" role="alert"></span>
             </div>
-            <button type="submit" class="btn-primary full" id="form-submit">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <button type="submit" class="btn-primary full magnetic-btn" id="form-submit">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="22" y1="2" x2="11" y2="13" />
                 <polygon points="22 2 15 22 11 13 2 9 22 2" />
               </svg>
-              Kirim Pesan
+              <span class="btn-label">Kirim Pesan</span>
             </button>
-            <div class="form-ok" id="form-ok" style="display:none;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <div class="form-status" id="form-ok" role="status" aria-live="polite" hidden>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="20 6 9 17 4 12" />
               </svg>
-              Pesan berhasil dikirim! Terima kasih 🙏
+              <span id="form-status-text">Pesan berhasil dikirim. Terima kasih telah menghubungi saya.</span>
             </div>
           </form>
         </div>
@@ -1483,19 +1679,32 @@
     </div>
   </section>
 
-  <!-- POPUP MODAL UNTUK SERTIFIKAT -->
-  <div id="cert-modal" class="modal-backdrop" aria-hidden="true" role="dialog">
-    <div class="modal-wrapper">
-      <button class="modal-close-btn" id="modal-close" aria-label="Tutup sertifikat">&times;</button>
+  <!-- NATIVE DIALOG SERTIFIKAT (Top-Layer, @starting-style, closedby="any") -->
+  <dialog id="cert-modal" class="cert-dialog" closedby="any" aria-labelledby="cert-dialog-title">
+    <div class="cert-dialog-shell">
+      <div class="cert-dialog-topbar">
+        <div class="cert-dialog-meta">
+          <span class="cert-dialog-kicker" id="cert-dialog-issuer">Dokumen Terverifikasi</span>
+          <h2 class="cert-dialog-heading" id="cert-dialog-title">Detail Sertifikat</h2>
+        </div>
+        <div class="cert-dialog-actions">
+          <a id="cert-dialog-external" class="cert-dialog-ext" href="#" target="_blank" rel="noopener" hidden>
+            <span>Buka Tab Baru</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </a>
+          <button type="button" class="modal-close-btn" id="modal-close" aria-label="Tutup dialog sertifikat" autofocus>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </div>
       <div class="modal-body">
-        <!-- RENDER SERTIFIKAT DINAMIS -->
         <div id="cert-viewer-area">
           <div class="mock-cert-document">
             <div class="cert-border-pattern">
               <div class="cert-inner-content">
                 <div class="cert-watermark">UBSI</div>
                 <div class="cert-header-m">
-                  <div class="cert-logo-mock">🏅</div>
+                  <div class="cert-logo-mock"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg></div>
                   <h4 class="cert-main-title">SERTIFIKAT KOMPETENSI</h4>
                   <p class="cert-sub-title">Certificate of Completion / Training / Achievement</p>
                 </div>
@@ -1526,7 +1735,7 @@
         </div>
       </div>
     </div>
-  </div>
+  </dialog>
 
   <!-- FOOTER -->
   <footer class="footer" role="contentinfo">
@@ -1572,13 +1781,16 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2025 Dandy Huffaz Ichlamsyah • Sistem Informasi, Universitas Bina Sarana Informatika</p>
+      <p>© 2026 Dandy Huffaz Ichlamsyah • Sistem Informasi, Universitas Bina Sarana Informatika</p>
       <a href="https://dandyhi.me/dandy-portfolio/" target="_blank" rel="noopener" class="footer-univ-link"
         id="footer-universal">Portofolio Universal →</a>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 
 </html>
